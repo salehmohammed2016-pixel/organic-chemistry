@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>منصة الكيمياء العضوية</title>
+<style>
+body{font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;margin:0;background:#f4f6fb;color:#1d2433;line-height:1.7}
+header{background:#1f3a5f;color:#fff;padding:12px 18px;font-weight:700}
+#status{background:#fff7e6;color:#7a4a00;padding:6px 18px;font-size:14px}
+#status:empty{display:none}
+main{max-width:960px;margin:18px auto;padding:0 14px}
+.card{background:#fff;border-radius:12px;padding:16px 18px;box-shadow:0 1px 3px rgba(0,0,0,.08);margin-bottom:14px}
+.card.warn{background:#fffaf0;border:1px solid #f6ad55}
+.card.bad{color:#c53030}
+.card.sticky{position:sticky;top:0;z-index:5}
+button{font:inherit;border:0;border-radius:8px;padding:8px 14px;background:#2b6cb0;color:#fff;cursor:pointer}
+button.ghost{background:#e2e8f0;color:#1d2433}button.ok{background:#2f855a}
+button:disabled{opacity:.5;cursor:not-allowed}
+input{font:inherit;padding:8px 10px;border:1px solid #cbd5e0;border-radius:8px;max-width:100%;box-sizing:border-box}
+a{color:#2b6cb0}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.muted{color:#64748b;font-size:14px}
+.opt{display:block;padding:10px 12px;border:1px solid #cbd5e0;border-radius:10px;margin:8px 0;cursor:pointer}
+.opt.sel{border-color:#2b6cb0;background:#ebf4ff}
+.opt.right{border-color:#2f855a;background:#f0fff4}
+.opt.wrong{border-color:#c53030;background:#fff5f5}
+.good{color:#2f855a}.bad-t{color:#c53030}
+.toast{position:fixed;bottom:18px;inset-inline-start:18px;background:#1d2433;color:#fff;padding:10px 16px;border-radius:10px;z-index:99}
+.toast.err{background:#c53030}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header>منصة الكيمياء العضوية <button id="langBtn" class="ghost" type="button" style="float:left;padding:4px 10px;font-size:14px">English</button></header>
+<div id="status"></div>
+<main id="app"><div class="card">جارٍ التحميل…</div></main>
+<script src="config.js"></script>
+<script src="js/bundle-crypto.js"></script>
+<script src="js/offline.js"></script>
+<script src="js/content.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
